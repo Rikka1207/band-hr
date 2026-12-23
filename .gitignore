@@ -1,0 +1,9 @@
+build/
+*.apk
+*.idsig
+*.png
+*.jpg
+*.keystore
+*.jks
+.DS_Store
+local.properties
